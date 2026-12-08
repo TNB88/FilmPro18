@@ -130,7 +130,7 @@
         "iconUrl": "https://www.google.com/s2/favicons?domain=viet69.pw&sz=%size%",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/TNB88/FilmPro18/tree/main",
-        "fileSize": 20484,
+        "fileSize": 21057,
         "status": 1,
         "authors": [
             "TNB88"
@@ -138,12 +138,12 @@
         "tvTypes": [
             "NSFW"
         ],
-        "version": 1,
+        "version": 2,
         "internalName": "Viet69Provider",
-        "url": "https://raw.githubusercontent.com/TNB88/FilmPro18/refs/heads/main/Viet69Provider.cs3",
+        "url": "https://raw.githubusercontent.com/TNB88/FilmPro18/refs/heads/main/Viet69Provider.cs3?v=2",
         "name": "Viet69",
-        "fileHash": "sha256-3ff5b84227a8bee904ff9ecada076184fe98be74d9e57a7998dee5818e1eeabc",
-        "description": "Viet69 – danh sách, tìm kiếm và phát video",
+        "fileHash": "sha256-9af7175a73e6fae3ffa3ea12d24818f744f6b903f644690315de17b6b22160dc",
+        "description": "Viet69 – danh mục, tìm kiếm và phát video",
         "language": "vi"
     }
 ]
