@@ -107,10 +107,10 @@
         "language": "zh"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=phimsexai.xyz&sz=%size%",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=phimsexai.shop&sz=%size%",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/TNB88/FilmPro18/tree/main",
-        "fileSize": 22105,
+        "fileSize": 23182,
         "status": 1,
         "authors": [
             "TNB88"
@@ -118,11 +118,11 @@
         "tvTypes": [
             "NSFW"
         ],
-        "version": 1,
+        "version": 2,
         "internalName": "PhimSexAIProvider",
-        "url": "https://raw.githubusercontent.com/TNB88/FilmPro18/refs/heads/main/PhimSexAIProvider.cs3",
+        "url": "https://raw.githubusercontent.com/TNB88/FilmPro18/refs/heads/main/PhimSexAIProvider.cs3?v=2",
         "name": "PhimSexAI",
-        "fileHash": "sha256-d679b27d2049638d32ea794744c0be75e0e7091a7a5871e314a09787355c1073",
+        "fileHash": "sha256-95a2bc0d0ddb57df454da4670e7369222bffdfa39e3053f780ea59059f2083b9",
         "description": "PhimSexAI – tìm kiếm, phim lẻ và phim theo tập",
         "language": "vi"
     },
