@@ -145,5 +145,25 @@
         "fileHash": "sha256-8c75e554b906e4619530561eb7a3a4354487fab3015115779f14bb7e785904d4",
         "description": "Viet69 – danh mục, tìm kiếm và phát video",
         "language": "vi"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=sexsub.bet&sz=%size%",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/TNB88/FilmPro18/tree/main",
+        "fileSize": 24623,
+        "status": 1,
+        "authors": [
+            "TNB88"
+        ],
+        "tvTypes": [
+            "NSFW"
+        ],
+        "version": 1,
+        "internalName": "SexSubProvider",
+        "url": "https://raw.githubusercontent.com/TNB88/FilmPro18/refs/heads/main/SexSubProvider.cs3",
+        "name": "SexSub",
+        "fileHash": "sha256-f4ca67a8e836ca426e0dda0c64f7cd862514424b3d1b491f9d25679a9e9c4be4",
+        "description": "SexSub – danh mục, tìm kiếm và phát theo tập",
+        "language": "vi"
     }
 ]
