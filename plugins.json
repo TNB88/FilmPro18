@@ -90,7 +90,7 @@
         "iconUrl": "https://www.google.com/s2/favicons?domain=huangguoai.com&sz=%size%",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/TNB88/FilmPro18/tree/main",
-        "fileSize": 33301,
+        "fileSize": 33107,
         "status": 1,
         "authors": [
             "TNB88"
@@ -98,11 +98,11 @@
         "tvTypes": [
             "NSFW"
         ],
-        "version": 3,
+        "version": 4,
         "internalName": "HuangguoProvider",
-        "url": "https://raw.githubusercontent.com/TNB88/FilmPro18/refs/heads/main/HuangguoProvider.cs3?v=3",
+        "url": "https://raw.githubusercontent.com/TNB88/FilmPro18/refs/heads/main/HuangguoProvider.cs3?v=4",
         "name": "Huangguo",
-        "fileHash": "sha256-17b3a69f0f25bb8e3bf6da10b221955bcc10e71baca46c6ece64b67b6e3c60c7",
+        "fileHash": "sha256-234c4dc6a092dbe38a1a11d48147a901b8af51c85f3aa122e4564daeefa17569",
         "description": "Huangguo – poster, thể loại, bảng xếp hạng và video theo tập",
         "language": "zh"
     },
