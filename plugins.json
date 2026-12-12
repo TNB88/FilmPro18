@@ -158,9 +158,9 @@
         "tvTypes": [
             "NSFW"
         ],
-        "version": 1,
+        "version": 2,
         "internalName": "SexSubProvider",
-        "url": "https://raw.githubusercontent.com/TNB88/FilmPro18/refs/heads/main/SexSubProvider.cs3",
+        "url": "https://raw.githubusercontent.com/TNB88/FilmPro18/d558f3156f4dffb6bcdbac01e65779cafe40391f/SexSubProvider.cs3",
         "name": "SexSub",
         "fileHash": "sha256-89acdf1d0ec3e2e33dd96c5317834a5c7c761a1ce8eae1bff5d80dc466929572",
         "description": "SexSub – danh mục, tìm kiếm và phát theo tập",
