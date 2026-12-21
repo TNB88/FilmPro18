@@ -147,10 +147,10 @@
         "language": "vi"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=sexsub.si&sz=%size%",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=sexsub.top&sz=%size%",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/TNB88/FilmPro18/tree/main",
-        "fileSize": 25759,
+        "fileSize": 32403,
         "status": 1,
         "authors": [
             "TNB88"
@@ -158,11 +158,11 @@
         "tvTypes": [
             "NSFW"
         ],
-        "version": 5,
+        "version": 6,
         "internalName": "SexSubProvider",
-        "url": "https://raw.githubusercontent.com/TNB88/FilmPro18/d668648104d3c31e5a01c9a1a8fbdb3dfdb6a27f/SexSubProvider.cs3",
+        "url": "https://raw.githubusercontent.com/TNB88/FilmPro18/9e60ed51659e0277ce5c5f1ffbf2bbdfff6ad6f2/SexSubProvider.cs3",
         "name": "SexSub",
-        "fileHash": "sha256-7aa8ad77d7233142eeb0050a057f1c6fad88fd998a06dfc1506d25e38983760a",
+        "fileHash": "sha256-bc3f8272b733023648b80f98e63eeabc57bf1ff6dcaed4b14cad4e57689bc1df",
         "description": "SexSub – danh mục, tìm kiếm và phát theo tập",
         "language": "vi"
     }
