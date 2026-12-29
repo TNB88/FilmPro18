@@ -20,7 +20,7 @@
         "iconUrl": "https://www.google.com/s2/favicons?domain=krx18.com&sz=%size%",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/TNB88/FilmPro18/tree/main",
-        "fileSize": 51404,
+        "fileSize": 54397,
         "status": 1,
         "authors": [
             "TNB88"
@@ -28,11 +28,11 @@
         "tvTypes": [
             "NSFW"
         ],
-        "version": 11,
+        "version": 12,
         "internalName": "KRX18Provider",
-        "url": "https://raw.githubusercontent.com/TNB88/FilmPro18/be036182fb9a7af21433b884840f8618ef157069/KRX18Provider.cs3",
+        "url": "https://raw.githubusercontent.com/TNB88/FilmPro18/e43167f8a3628ae89393570fe023b26d24a331b6/KRX18Provider.cs3",
         "name": "KRX18Provider",
-        "fileHash": "sha256-8a1e8ce6a31dd47d321689d2cd323118cd20f1ba88001004325980c801374bc9"
+        "fileHash": "sha256-ef39802f98120d69acd6af169bf2ae1d2e66f33a81a4748a5129691c88da11f7"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=sextop1.mba&sz=%size%",
@@ -52,10 +52,10 @@
         "name": "Sextop1Provider"
     },
     {
-        "iconUrl": "https://www.google.com/s2/favicons?domain=vlxx.app&sz=%size%",
+        "iconUrl": "https://www.google.com/s2/favicons?domain=vlxx.luxe&sz=%size%",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/TNB88/FilmPro18/tree/main",
-        "fileSize": 13438,
+        "fileSize": 21513,
         "status": 1,
         "authors": [
             "anhdaden"
@@ -63,11 +63,11 @@
         "tvTypes": [
             "NSFW"
         ],
-        "version": 11,
+        "version": 12,
         "internalName": "VlxxProvider",
-        "url": "https://raw.githubusercontent.com/TNB88/FilmPro18/7c375e37bb083cf66c656c0a12ad5233702afd25/VlxxProvider.cs3",
+        "url": "https://raw.githubusercontent.com/TNB88/FilmPro18/e43167f8a3628ae89393570fe023b26d24a331b6/VlxxProvider.cs3",
         "name": "VlxxProvider",
-        "fileHash": "sha256-e5c99673a5094476904372c4c46304f1cc0a6b7c245480f8af1cc464a641cb96"
+        "fileHash": "sha256-25a4a6dd69fd6e5d728312110e4dbd6e86cee63f22a1c84dceec2f9209bc8e96"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=javdock.com&sz=%size%",
